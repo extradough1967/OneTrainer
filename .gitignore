@@ -1,3 +1,5 @@
+# If you modify this file, remember to update .dockerignore as well.
+
 # development
 .idea
 *.bak
